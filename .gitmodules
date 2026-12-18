@@ -1,0 +1,3 @@
+[submodule "motionlens"]
+	path = motionlens
+	url = https://github.com/amter04/MotionLens.git
